@@ -1,0 +1,6 @@
+{
+  "name": "FLASHCUT - Instant Photography & Live Event Gallery",
+  "description": "World-class instant professional photoshoots, live event galleries, drone shoots, and instant 4K reels delivery.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
